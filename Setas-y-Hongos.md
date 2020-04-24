@@ -24,5 +24,5 @@
 # Boletus Satanas
 ![boletus satanas](https://user-images.githubusercontent.com/56063961/80205353-bf08e100-862a-11ea-99ab-7495665a3457.jpeg)
 
-#Gyromitra Esculenta
+# Gyromitra Esculenta
 ![Gyromitra_esculenta](https://user-images.githubusercontent.com/56063961/80205367-c5975880-862a-11ea-9b31-872afb4af8f7.jpeg)
