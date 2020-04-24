@@ -12,3 +12,17 @@
 ![Agaricus campestris](https://user-images.githubusercontent.com/56063961/80201154-fb850e80-8623-11ea-96e7-0648e52190b3.jpeg)
 # Amanita Muscaria
 ![Amanita Muscaria](https://user-images.githubusercontent.com/56063961/80201137-f7f18780-8623-11ea-9860-095967a954c2.PNG)
+# Amanita Verna
+![Amanita_Verna](https://user-images.githubusercontent.com/56063961/80205310-adbfd480-862a-11ea-9057-c9a3468e91df.jpeg)
+# Cortinarus Orellanus
+
+![Cortinarus_orellanus](https://user-images.githubusercontent.com/56063961/80205323-b44e4c00-862a-11ea-8eb0-bf9a774006c3.jpeg)
+
+# Amanita Phalloides
+![Amanita_phalloides](https://user-images.githubusercontent.com/56063961/80205333-b87a6980-862a-11ea-9d4a-3d05b2ac1239.jpeg)
+
+# Boletus Satanas
+![boletus satanas](https://user-images.githubusercontent.com/56063961/80205353-bf08e100-862a-11ea-99ab-7495665a3457.jpeg)
+
+#Gyromitra Esculenta
+![Gyromitra_esculenta](https://user-images.githubusercontent.com/56063961/80205367-c5975880-862a-11ea-9b31-872afb4af8f7.jpeg)
